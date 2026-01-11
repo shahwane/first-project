@@ -1,0 +1,34 @@
+@media only screen and (max-width: 768px) { 
+    ul.header {
+    display: none;
+}
+p.LANGUAGES
+
+ {
+    display: none;
+}
+.mu-login {
+    display: none;
+}
+.mu-list-items-products-bike {
+    flex-direction: column;
+    display: flex
+;
+}
+.mu-about-project {
+    padding: 5px 5px;
+}
+
+.mu-lists-things {
+    width: 768px;
+    margin: 0px;
+    padding: 5px 5px;
+}
+.mu-properties-tells {
+    display: flex
+;
+    flex-direction: column;
+}
+}
+
+
